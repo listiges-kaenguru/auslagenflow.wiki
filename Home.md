@@ -1,0 +1,40 @@
+# VereinsAuslagen
+
+Web-App (PWA) für kleine Vereine: Mitglieder erfassen ihre Auslagen mit Belegfoto oder PDF,
+reichen sie gesammelt als PDF bei der Kasse ein und sehen jederzeit, was offen, eingereicht oder
+erstattet ist. Die Daten liegen zentral in MySQL/MariaDB, jede Person hat ein eigenes Konto.
+Läuft auf normalem Shared-Webhosting mit PHP – ohne Build-Schritt, ohne npm oder Composer.
+
+Aktuelle Version: **3.0.4** · Lizenz: **GPL-3.0** · Quellcode: [Repository](https://github.com/listiges-kaenguru/AuslagenVerwaltung)
+
+## Für Vereinsmitglieder
+
+- [Erste Schritte](Erste-Schritte) – Anmeldung, App installieren, Überblick
+- [Auslagen erfassen und einreichen](Auslagen-erfassen-und-einreichen)
+- [Export und Datensicherung](Export-und-Datensicherung)
+- [Profil und Anmeldesicherheit](Profil-und-Anmeldesicherheit) – Stammdaten, Passwort, 2FA, Passkeys
+- [Häufige Fragen](Haeufige-Fragen)
+
+## Für Administratoren und Betreiber
+
+- [Installation](Installation)
+- [Administration](Administration) – Benutzer verwalten, Datenbank wechseln
+- [Betrieb und Sicherheit](Betrieb-und-Sicherheit)
+
+## Für Entwickler
+
+- [Entwicklung](Entwicklung) – Aufbau, Konventionen, Checkliste, API-Routen
+- [Roadmap](Roadmap) – geplante Funktionen und offene Punkte
+
+## Funktionen auf einen Blick
+
+- Auslagen erfassen (Datum, Händler, Betrag, Notiz, Beleg als Foto oder PDF), Status
+  offen → eingereicht → erstattet
+- Einreichungs-PDF mit Übersicht, Stammdaten und allen Belegen
+- Export als CSV, PDF oder ZIP, Datensicherung als ZIP
+- Installierbar als App (PWA), Hell-/Dunkel-Modus
+- Benutzerkonten mit Rollen **Admin** und **Benutzer**, Zwei-Faktor-Anmeldung (TOTP) und Passkeys
+- Admin-Bereich: Benutzer anlegen, sperren, zurücksetzen, löschen; Datenbank-Verbindung wechseln
+
+> Die ausführliche Bedienungsanleitung steht auch als eine Datei im Repository:
+> [BENUTZERHANDBUCH.md](https://github.com/listiges-kaenguru/AuslagenVerwaltung/blob/main/BENUTZERHANDBUCH.md).
