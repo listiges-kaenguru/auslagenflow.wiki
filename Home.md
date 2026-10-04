@@ -24,6 +24,7 @@ Aktuelle Version: **3.0.4** · Lizenz: **GPL-3.0** · Quellcode: [Repository](ht
 ## Für Entwickler
 
 - [Entwicklung](Entwicklung) – Aufbau, Konventionen, Checkliste, API-Routen
+- [Mitwirken](Mitwirken) – Fehler melden, Ideen einbringen, Code beitragen
 - [Roadmap](Roadmap) – geplante Funktionen und offene Punkte
 
 ## Funktionen auf einen Blick
