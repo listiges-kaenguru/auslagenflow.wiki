@@ -7,7 +7,8 @@ Die Installation und die Einrichtung des Servers sind auf der Seite [Installatio
 
 1. **➕ Neuer Benutzer** antippen.
 2. Einen **Benutzernamen** eingeben (3–50 Zeichen: Buchstaben, Ziffern, `. _ @ -`). Vor- und
-   Nachname sind optional. Als **Rolle** *Benutzer* oder *Administrator* wählen.
+   Nachname sind optional. Als **Rolle** *Benutzer* oder *Administrator* wählen und als
+   **Kassenrolle** *Keine*, *Kassenwart* oder *Vorstand*.
 3. **Anlegen** antippen. Die App zeigt ein **Startpasswort**, und zwar **nur dieses eine Mal**.
    Kopiere es und gib es der Person zusammen mit Benutzername und Adresse der App weiter.
    Bei der ersten Anmeldung muss sie ein eigenes Passwort festlegen.
@@ -20,16 +21,17 @@ In der Liste siehst du zu jedem Konto die Rolle, den Status (z. B. *Gesperrt*, *
 | Knopf | Wirkung |
 |---|---|
 | **Zum Admin machen / Zum Benutzer machen** | Rolle ändern |
+| **Kassenrolle: Keine / Kassenwart / Vorstand** | Zugang zum Bereich **Kasse** vergeben oder entziehen (siehe [Kassenwart und Vorstand](Kassenwart-und-Vorstand)). Auch für dein eigenes Konto möglich. |
 | **Sperren / Entsperren** | Gesperrte Konten können sich nicht anmelden. Laufende Sitzungen enden sofort. |
 | **Passwort zurücksetzen** | Erzeugt ein neues Startpasswort. Alle Sitzungen des Kontos enden. |
 | **2FA & Passkeys zurücksetzen** | Entfernt Zwei-Faktor-Anmeldung und alle Passkeys, z. B. wenn das Smartphone verloren ging |
-| **Löschen** | Löscht das Konto **mit allen Auslagen und Belegen** endgültig. Bestätigung mit deinem Passwort. |
+| **Löschen** | Löscht das Konto **mit allen Auslagen und Belegen** endgültig. Bestätigung mit deinem Passwort. Wurde für das Konto schon eine Erstattung veranlasst, ist Löschen nicht möglich. Sperre es dann stattdessen. |
 
-Dein eigenes Konto kannst du hier nicht ändern. Der **letzte aktive Administrator** kann nicht
+Dein eigenes Konto kannst du hier nicht ändern, außer der Kassenrolle. Der **letzte aktive Administrator** kann nicht
 gesperrt, herabgestuft oder gelöscht werden. So kann sich niemand versehentlich aussperren.
 
 Wer ein Konto verlässt, sollte vorher unter **Export** ein Backup seiner Auslagen speichern.
-Administratoren haben keinen Zugriff auf fremde Auslagen.
+Administratoren haben keinen Zugriff auf fremde Auslagen, außer sie haben selbst eine Kassenrolle.
 
 ### Datenbank-Verbindung
 

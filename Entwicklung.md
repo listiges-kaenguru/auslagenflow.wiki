@@ -12,7 +12,7 @@ Wie du Fehler meldest und Änderungen einreichst, steht unter [Mitwirken](Mitwir
 index.html, manifest.webmanifest, sw.js   PWA-Hülle (API-Anfragen werden nie gecacht)
 css/, fonts/, app-icons/   Gestaltung, Schrift, App-Symbole
 vendor/                   Fremdbibliotheken (jszip, pdf-lib, qrcode)
-js/main.js                Einstieg, Hash-Routing (#neu, #uebersicht, #export, #profil)
+js/main.js                Einstieg, Hash-Routing (#neu, #uebersicht, #export, #kasse, #profil)
 js/ansicht-*.js           Ansichten, rendern per innerHTML in #hauptInhalt
 js/api.js                 fetch-Wrapper (CSRF-Header, Fehler, 401 → Anmeldung)
 js/sitzung.js             Serverstatus, angemeldeter Benutzer
@@ -20,10 +20,11 @@ js/speicher.js            In-Memory-Cache der eigenen Auslagen über die API
 js/hilfen.js              Hilfsfunktionen, registriereAktionen, zeigeToast
 js/detail.js              Detail-Bottom-Sheet
 js/einreichen.js, export.js, pdf.js   Einreichungs-PDF, Export, ZIP
+js/ansicht-kasse.js       Kasse: Einreichungen aller Mitglieder (Kassenwart/Vorstand)
 js/webauthn.js            Passkeys im Browser
 api/index.php             einziger öffentlicher PHP-Einstieg (Router: api/?r=…)
 api/lib/                  HTTP, Konfiguration, DB/Schema, Sitzung, TOTP, WebAuthn
-api/routen/               Einrichtung, Anmeldung, Profil, Auslagen/Belege, Admin
+api/routen/               Einrichtung, Anmeldung, Profil, Auslagen/Einreichungen/Belege, Kasse, Admin
 api/config/config.php     wird bei der Einrichtung erzeugt (DB-Zugang + Schlüssel)
 ```
 
@@ -33,8 +34,13 @@ api/config/config.php     wird bei der Einrichtung erzeugt (DB-Zugang + Schlüss
 - Antwort immer über `antworte([...])` → `{ok:true,…}`; fachliche Fehler als
   `throw new ApiFehler('Text für Nutzer', status)` → `{ok:false, fehler}`.
 - `declare(strict_types=1);`, nur Prepared Statements über `abfrage()`.
-- Jede Route prüft zuerst `erfordereLogin()` bzw. `erfordereAdmin()`; Auslagen-Zugriffe immer
-  mit `benutzer_id = ?` einschränken.
+- Jede Route prüft zuerst `erfordereLogin()`, `erfordereAdmin()` bzw. `erfordereKassenrolle()`;
+  Auslagen-Zugriffe immer mit `benutzer_id = ?` einschränken.
+- Einzige Ausnahme sind die Routen in `routen/kasse.php`: fremde Auslagen nur mit Kassenrolle und
+  nur ab Status „eingereicht“; der Vorstand liest nur, der Kassenwart schaltet nur
+  eingereicht ↔ veranlasst. `rolle` (admin/user) und `kassenrolle` sind unabhängig voneinander.
+- Ist `veranlasst_am` gesetzt, ist eine Auslage gesperrt (nicht löschbar, Angaben/Beleg
+  unveränderlich, Status nur veranlasst ↔ erstattet).
 
 ### API-Routen (`api/?r=…`)
 
@@ -43,13 +49,15 @@ api/config/config.php     wird bei der Einrichtung erzeugt (DB-Zugang + Schlüss
 | `einrichtung.php` | `GET status`, `POST einrichtung` |
 | `anmeldung.php` | `POST anmeldung/passwort`, `anmeldung/mfa`, `anmeldung/passkey-optionen`, `anmeldung/passkey`, `abmeldung` |
 | `profil.php` | `GET profil`, `PUT profil/stammdaten`, `POST profil/passwort`, `profil/totp/{start,bestaetigen,deaktivieren,neue-codes}`, `POST/DELETE profil/passkey`, `POST profil/passkey-optionen` |
-| `auslagen.php` | `GET/POST/PUT/DELETE auslagen`, `POST auslagen/status`, `GET/PUT/DELETE beleg` |
+| `auslagen.php` | `GET/POST/PUT/DELETE auslagen`, `POST auslagen/status`, `POST/DELETE einreichungen`, `GET/PUT/DELETE beleg` |
+| `kasse.php` | `GET kasse/auslagen`, `GET kasse/beleg`, `POST kasse/status` (Kassenwart/Vorstand) |
 | `admin.php` | `GET/POST/PUT admin/benutzer`, `POST admin/benutzer/{passwort,mfa-zuruecksetzen,loeschen}`, `GET/POST admin/db`, `POST admin/db/test` |
 
-### Datenbank (Schema 1)
+### Datenbank (Schema 2)
 
-`va_meta`, `va_benutzer`, `va_wiederherstellung`, `va_passkeys`, `va_auslagen`, `va_belege`
-(Belege als LONGBLOB), `va_anmeldeversuche`.
+`va_meta`, `va_benutzer` (mit `kassenrolle`), `va_wiederherstellung`, `va_passkeys`,
+`va_einreichungen`, `va_auslagen` (mit `einreichung_id`, `veranlasst_am`, `veranlasst_von`),
+`va_belege` (Belege als LONGBLOB), `va_anmeldeversuche`.
 
 ## Frontend
 

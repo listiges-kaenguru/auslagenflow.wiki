@@ -3,7 +3,7 @@
 ## Exportieren
 
 Unter **Export** wählst du oben aus, welche Auslagen exportiert werden sollen:
-**Offen**, **Eingereicht** (voreingestellt), **Erstattet** oder **Alle**. Darunter siehst du die
+**Offen**, **Eingereicht** (voreingestellt), **Erstattung veranlasst**, **Erstattet** oder **Alle**. Darunter siehst du die
 enthaltenen Auslagen und die Summe.
 
 | Knopf | Ergebnis |
@@ -30,3 +30,8 @@ das letzte älter als 30 Tage, erinnert dich die App daran.
 Übernommen werden die Auslagen mit Status und Belegen. Deine Stammdaten werden nur übernommen,
 wenn sie im Profil noch leer sind. Auslagen, die schon vorhanden sind, werden übersprungen. Du
 kannst dasselbe Backup also gefahrlos mehrmals einspielen.
+
+**Hinweis:** Auslagen, die im Backup auf **Erstattung veranlasst** stehen, werden als
+**Eingereicht** übernommen, denn diesen Status kann nur der Kassenwart setzen. Damit entfällt
+auch ihre Sperre. Die App weist nach dem Einspielen darauf hin. Bitte den Kassenwart, die
+Erstattung bei Bedarf erneut als veranlasst zu markieren.

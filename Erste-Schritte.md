@@ -39,13 +39,14 @@ bleiben dabei erhalten. Welche Version du gerade nutzt, siehst du ganz unten im 
 
 ## Die App im Überblick
 
-Unten auf dem Bildschirm findest du vier Bereiche:
+Unten auf dem Bildschirm findest du vier Bereiche (Kassenwart und Vorstand fünf):
 
 | Bereich | Wofür |
 |---|---|
 | **Neu** | Eine neue Auslage mit Beleg erfassen |
 | **Übersicht** | Alle Auslagen mit Summen, nach Status filtern, Details öffnen, einreichen |
 | **Export** | PDF, Excel-Tabelle (CSV) oder ZIP mit Belegen erstellen, Datensicherung |
+| **Kasse** | Nur für Kassenwart und Vorstand: eingereichte Auslagen aller Mitglieder ([Kassenwart und Vorstand](Kassenwart-und-Vorstand)) |
 | **Profil** | Stammdaten, Passwort, Zwei-Faktor-Anmeldung, Passkeys, Abmelden |
 
 Jede Auslage hat einen **Status**:
@@ -54,10 +55,12 @@ Jede Auslage hat einen **Status**:
 |---|---|
 | ○ **Offen** | Erfasst, aber noch nicht bei der Kasse eingereicht |
 | ◐ **Eingereicht** | Bei der Kasse abgegeben, Geld noch nicht erhalten |
-| ● **Erstattet** | Das Geld ist auf deinem Konto |
+| ◕ **Erstattung veranlasst** | Der Kassenwart hat die Überweisung angestoßen. Diesen Status setzt nur der Kassenwart. |
+| ● **Erstattet** | Das Geld ist auf deinem Konto. Diesen Status setzt du selbst. |
 
 Mit dem Knopf oben rechts wechselst du zwischen hellem Design, dunklem Design und der Einstellung
 deines Geräts.
 
 **Am Computer** springst du mit den Tasten **Alt+1** bis **Alt+4** direkt zu Neu, Übersicht,
-Export und Profil. **Esc** schließt ein geöffnetes Fenster.
+Export und Profil, mit **Alt+5** zur Kasse (nur Kassenwart und Vorstand). **Esc** schließt ein
+geöffnetes Fenster.

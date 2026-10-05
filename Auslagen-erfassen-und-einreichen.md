@@ -30,18 +30,26 @@ Einen Beleg musst du nicht sofort anhängen. Du kannst ihn später nachreichen
 ## Auslagen ansehen und ändern
 
 Unter **Übersicht** siehst du oben die Gesamtsumme und darunter die Summen je Status.
-Mit den Knöpfen **Alle / Offen / Eingereicht / Erstattet** filterst du die Liste.
+Mit den Knöpfen **Alle / Offen / Eingereicht / Veranlasst / Erstattet** filterst du die Liste.
 
 Tippe auf eine Auslage, um die **Details** zu öffnen. Dort kannst du:
 
 - **den Status ändern:** auf *Offen*, *Eingereicht* oder *Erstattet* tippen. Setze eine Auslage
-  auf **Erstattet**, sobald das Geld angekommen ist.
+  auf **Erstattet**, sobald das Geld angekommen ist. *Erstattung veranlasst* setzt nur der
+  Kassenwart, der Knopf ist für dich deshalb ausgegraut.
 - **den Beleg ansehen**, **⬇ herunterladen**, **ersetzen** (📷 Neues Foto, 📁 Andere Datei) oder
   **entfernen**. Fehlt der Beleg, kannst du ihn hier nachreichen.
 - mit **✏️ Angaben bearbeiten** Datum, Händler, Betrag und Verwendungszweck ändern.
 - mit **🗑 Auslage löschen** die Auslage entfernen. Das kann nicht rückgängig gemacht werden.
 
 Geschlossen wird das Fenster mit ✕, mit einem Tipp daneben oder mit der Zurück-Taste des Smartphones.
+
+**🔒 Nach „Erstattung veranlasst“ ist die Auslage gesperrt.** Damit nachvollziehbar bleibt, was
+erstattet wurde, kannst du sie dann nicht mehr löschen. Auch Angaben und Beleg kannst du nicht mehr
+ändern; den Beleg kannst du weiterhin ansehen und herunterladen. Den Status kannst du nur noch
+zwischen *Erstattung veranlasst* und *Erstattet* wechseln. Im Detail-Fenster steht, wann und von
+wem die Erstattung veranlasst wurde. Ist etwas falsch, wende dich an den Kassenwart. Er kann die
+Veranlassung zurücknehmen, solange du die Auslage noch nicht auf *Erstattet* gesetzt hast.
 
 Hast du die App auf mehreren Geräten geöffnet, holt sie beim Zurückwechseln automatisch den
 neuesten Stand vom Server.
@@ -61,6 +69,9 @@ So gibst du deine offenen Auslagen bei der Kasse ab:
 
 Die eingereichten Auslagen stehen danach auf **Eingereicht**. Tippst du im Fenster
 „Datei ist fertig“ auf **Abbrechen**, bleiben sie **Offen**.
+
+Kassenwart und Vorstand sehen deine Einreichung jetzt auch in der App, zusammen mit den Belegen.
+Das PDF schickst du trotzdem wie gewohnt an die Kasse.
 
 **Das enthält das Einreichungs-PDF:**
 

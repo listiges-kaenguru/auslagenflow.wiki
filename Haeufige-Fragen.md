@@ -29,7 +29,14 @@ In der aus **Firefox** installierten App gibt es für PDFs nur **PDF öffnen**. 
 Firefox. Dort speicherst du es über das Download-Symbol ⬇.
 
 **Kann der Administrator meine Auslagen sehen?**
-Nein. Administratoren verwalten nur die Konten. Die Auslagen sieht jede Person nur selbst.
+Nein. Administratoren verwalten nur die Konten. Deine offenen Auslagen sieht niemand außer dir.
+Sobald du einreichst, sehen **Kassenwart** und **Vorstand** sie, aber nur lesend. Der Kassenwart
+kann nur „Erstattung veranlasst“ setzen.
 
 **Ich habe versehentlich eingereicht.**
-Öffne die Auslage in der Übersicht und setze den Status wieder auf **Offen**.
+Öffne die Auslage in der Übersicht und setze den Status wieder auf **Offen**. Das geht, solange der
+Kassenwart die Erstattung noch nicht veranlasst hat.
+
+**Ich kann eine Auslage nicht mehr löschen oder ändern.**
+Der Kassenwart hat die Erstattung schon veranlasst (🔒, siehe
+[Auslagen ansehen und ändern](Auslagen-erfassen-und-einreichen#auslagen-ansehen-und-ändern)).

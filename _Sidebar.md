@@ -7,6 +7,9 @@
 - [Profil und Anmeldesicherheit](Profil-und-Anmeldesicherheit)
 - [Häufige Fragen](Haeufige-Fragen)
 
+**Kasse**
+- [Kassenwart und Vorstand](Kassenwart-und-Vorstand)
+
 **Admins und Betreiber**
 - [Installation](Installation)
 - [Administration](Administration)
