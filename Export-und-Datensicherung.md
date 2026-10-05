@@ -17,12 +17,16 @@ Ein **Export ändert keinen Status.** Nur **Einreichen** setzt Auslagen auf „E
 
 ## Datensicherung und Umstieg von der alten App
 
-Die Daten deines Vereins werden auf dem Server gesichert. Zusätzlich kannst du eine eigene Kopie
-speichern: **Export → Datensicherung & Import → 💾 Backup speichern**. Das Backup ist eine
-ZIP-Datei mit allen deinen Auslagen und Belegen. Hast du noch nie ein Backup gespeichert oder ist
-das letzte älter als 30 Tage, erinnert dich die App daran.
+Alle Daten liegen in der Datenbank deines Vereins und werden dort gesichert. Ein eigenes Backup
+brauchst du nicht – die Funktion dafür ist in der App normalerweise **ausgeblendet**. Für eine
+eigene Kopie nutze den Export (z. B. **🗜 Komplettpaket** mit allen Belegen).
 
-**Umstieg von der Einzelplatz-App** (der früheren Version ohne Anmeldung):
+Nur wenn der Betreiber sie vorübergehend einschaltet (etwa für den Umstieg von der alten App),
+erscheint unter **Export** der Bereich **Datensicherung & Import** mit **💾 Backup speichern** und
+**♻️ Backup einspielen**.
+
+**Umstieg von der Einzelplatz-App** (der früheren Version ohne Anmeldung) – dafür muss der
+Betreiber die Datensicherung einschalten:
 
 1. In der alten App: **Export → Datensicherung → Backup speichern**.
 2. In dieser App: **Export → ♻️ Backup einspielen** und die ZIP-Datei auswählen.

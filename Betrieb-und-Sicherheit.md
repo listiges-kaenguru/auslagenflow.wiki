@@ -6,8 +6,17 @@ Regelmäßig die **Datenbank sichern** (z. B. `mysqldump` oder Backup-Funktion d
 enthält auch alle Belege und Einreichungs-PDFs. Zusätzlich die Datei `api/config/config.php` sichern: Sie enthält den
 Schlüssel für die TOTP-Geheimnisse.
 
-Jedes Mitglied kann außerdem unter **Export → Datensicherung** ein ZIP seiner eigenen Daten
-speichern (siehe [Export und Datensicherung](Export-und-Datensicherung)).
+Die Datensicherung in der App (Export → „Backup speichern“ / „Backup einspielen“) ist
+**standardmäßig ausgeschaltet und ausgeblendet**, weil alle Daten in der Datenbank liegen. Zum Testen
+oder für den Umstieg von der Einzelplatz-Version lässt sie sich in `api/config/config.php`
+einschalten:
+
+```php
+return array (
+  'datensicherung' => true,   // ergänzen; zum Ausschalten wieder entfernen
+  'db' => array ( … ),
+  …
+```
 
 ## Datenbank wechseln
 
@@ -34,9 +43,11 @@ Nach einem Wechsel müssen sich alle neu anmelden.
 - Strikte Content-Security-Policy: keine Inline-Skripte oder -Styles
 - Jeder Benutzer sieht ausschließlich seine eigenen Auslagen; Admins verwalten Konten, sehen aber
   keine fremden Auslagen. Einzige Ausnahme: Kassenwart und Vorstand sehen fremde Auslagen ab Status
-  „eingereicht“ (offene nie). Inhalte ändern können sie nicht: Der Kassenwart setzt nur
-  „Erstattung veranlasst“, Kassenwart und Vorstand können eine Einreichung als Ganzes ablehnen.
-  Die IBAN der Mitglieder sieht nur der Kassenwart
+  „eingereicht“ (offene nie) und können sie kommentieren. Inhalte ändern können sie nicht: Der
+  Kassenwart setzt nur „Erstattung veranlasst“, Kassenwart und Vorstand können eine Einreichung als
+  Ganzes mit Begründung ablehnen. Die IBAN der Mitglieder sieht nur der Kassenwart
+- Kommentare sind nicht bearbeitbar und nur kurz (5 Minuten, ohne Antwort) löschbar; abgelehnte und
+  zurückgezogene Einreichungen bleiben mit PDF und Verlauf erhalten
 - Eingereichte Auslagen sind einzeln nicht mehr änderbar oder löschbar; nach veranlasster Erstattung
   lässt sich auch die Einreichung nicht mehr zurückziehen. Konten mit solchen Auslagen kann der Admin
   nur sperren, nicht löschen

@@ -56,6 +56,9 @@ nachgezogen. Die installierten Apps zeigen den Hinweis „Neue Version verfügba
 Frühere Versionen von VereinsAuslagen liefen ohne Server und speicherten alles im Browser.
 Jedes Mitglied übernimmt seine Daten selbst:
 
+Dafür vorübergehend die Datensicherung einschalten (`'datensicherung' => true` in
+`api/config/config.php`, siehe [Betrieb und Sicherheit](Betrieb-und-Sicherheit)) und danach wieder entfernen.
+
 1. In der bisherigen App: Export → Datensicherung → **Backup speichern** (ZIP).
 2. In der Mehrbenutzer-App anmelden: Export → **Backup einspielen** und die ZIP-Datei wählen.
 

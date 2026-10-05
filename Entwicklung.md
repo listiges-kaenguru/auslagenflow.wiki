@@ -21,6 +21,8 @@ js/hilfen.js              Hilfsfunktionen, registriereAktionen, zeigeToast
 js/detail.js              Detail-Bottom-Sheet
 js/einreichen.js, export.js, pdf.js   Einreichungs-PDF, Export, ZIP
 js/ansicht-kasse.js       Kasse: Einreichungen aller Mitglieder (Kassenwart/Vorstand)
+js/kommentare.js          Rückfragen: Verlauf, Formular, Gelesen-Stand
+js/klappen.js             einklappbare Bereiche (<details>), Zustand je Sitzung
 js/webauthn.js            Passkeys im Browser
 api/index.php             einziger öffentlicher PHP-Einstieg (Router: api/?r=…)
 api/lib/                  HTTP, Konfiguration, DB/Schema, Sitzung, TOTP, WebAuthn
@@ -42,6 +44,8 @@ api/config/config.php     wird bei der Einrichtung erzeugt (DB-Zugang + Schlüss
 - Einreichungen sind feste Gruppen: jede nicht offene Auslage gehört zu genau einer, Status ändert
   sich nur für die ganze Gruppe; einzeln sind eingereichte Auslagen nicht änderbar oder löschbar.
   Ist `veranlasst_am` gesetzt, lässt sich die Gruppe nicht mehr zurückziehen oder ablehnen.
+- Zurückziehen/Ablehnen schließen die Einreichung ab (`zustand`), statt sie zu löschen: PDF und
+  Kommentare bleiben erhalten. Kommentare schreiben nur bei aktiven Einreichungen.
 
 ### API-Routen (`api/?r=…`)
 
@@ -51,15 +55,17 @@ api/config/config.php     wird bei der Einrichtung erzeugt (DB-Zugang + Schlüss
 | `anmeldung.php` | `POST anmeldung/passwort`, `anmeldung/mfa`, `anmeldung/passkey-optionen`, `anmeldung/passkey`, `abmeldung` |
 | `profil.php` | `GET profil`, `PUT profil/stammdaten`, `POST profil/passwort`, `profil/totp/{start,bestaetigen,deaktivieren,neue-codes}`, `POST/DELETE profil/passkey`, `POST profil/passkey-optionen` |
 | `auslagen.php` | `GET/POST/PUT/DELETE auslagen`, `GET/PUT/DELETE beleg` |
-| `einreichungen.php` | `POST/DELETE einreichungen`, `POST einreichungen/status`, `POST einreichungen/uebernahme`, `GET/PUT einreichungen/pdf` |
+| `einreichungen.php` | `GET/POST/DELETE einreichungen`, `POST einreichungen/{status,zurueckziehen,uebernahme}`, `GET/PUT einreichungen/pdf` |
+| `kommentare.php` | `GET/POST/DELETE kommentare`, `POST kommentare/gelesen`, `GET kommentare/ungelesen` |
 | `kasse.php` | `GET kasse/auslagen`, `GET kasse/beleg`, `GET kasse/einreichung/pdf`, `POST kasse/einreichung/status`, `POST kasse/einreichung/ablehnen` (Kassenwart/Vorstand) |
 | `admin.php` | `GET/POST/PUT admin/benutzer`, `POST admin/benutzer/{passwort,mfa-zuruecksetzen,loeschen}`, `GET/POST admin/db`, `POST admin/db/test` |
 
-### Datenbank (Schema 4)
+### Datenbank (Schema 6)
 
 `va_meta`, `va_benutzer` (mit `kassenrolle`), `va_wiederherstellung`, `va_passkeys`,
-`va_einreichungen` (mit `art`: einreichung/uebernahme), `va_auslagen` (mit `einreichung_id`, `veranlasst_am`, `veranlasst_von`),
-`va_belege` (Belege als LONGBLOB), `va_einreichung_pdfs` (PDF als LONGBLOB), `va_anmeldeversuche`.
+`va_einreichungen` (mit `art`: einreichung/uebernahme, `zustand`: aktiv/abgelehnt/zurueckgezogen, `erstattet_am`, Eckdaten), `va_auslagen` (mit `einreichung_id`, `veranlasst_am`, `veranlasst_von`),
+`va_belege` (Belege als LONGBLOB), `va_einreichung_pdfs` (PDF als LONGBLOB), `va_kommentare`,
+`va_kommentar_gelesen`, `va_anmeldeversuche`.
 
 ## Frontend
 

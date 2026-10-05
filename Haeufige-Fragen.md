@@ -30,9 +30,14 @@ Firefox. Dort speicherst du es über das Download-Symbol ⬇.
 
 **Kann der Administrator meine Auslagen sehen?**
 Nein. Administratoren verwalten nur die Konten. Deine offenen Auslagen sieht niemand außer dir.
-Sobald du einreichst, sehen **Kassenwart** und **Vorstand** sie. Ändern können sie deine Auslagen
-nicht: Der Kassenwart setzt nur „Erstattung veranlasst“, und beide können eine Einreichung
-ablehnen. Dann bekommst du sie als offene Auslagen zurück.
+Sobald du einreichst, sehen **Kassenwart** und **Vorstand** sie und können Rückfragen stellen.
+Ändern können sie deine Auslagen nicht: Der Kassenwart setzt nur „Erstattung veranlasst“, und
+beide können eine Einreichung mit Begründung ablehnen. Dann bekommst du sie als offene Auslagen
+zurück.
+
+**Wie erfahre ich von Rückfragen?**
+Am roten Punkt an **Übersicht** und an **💬 neu** bei der Einreichung. Eine E-Mail gibt es noch
+nicht – schau also ab und zu in die App, solange eine Einreichung offen ist.
 
 **Ich habe versehentlich eingereicht.**
 Tippe in der Übersicht am Kasten der Einreichung auf **↩ Einreichung zurückziehen**. Das geht,

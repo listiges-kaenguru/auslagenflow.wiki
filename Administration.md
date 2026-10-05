@@ -30,7 +30,8 @@ In der Liste siehst du zu jedem Konto die Rolle, den Status (z. B. *Gesperrt*, *
 Dein eigenes Konto kannst du hier nicht ändern, außer der Kassenrolle. Der **letzte aktive Administrator** kann nicht
 gesperrt, herabgestuft oder gelöscht werden. So kann sich niemand versehentlich aussperren.
 
-Wer ein Konto verlässt, sollte vorher unter **Export** ein Backup seiner Auslagen speichern.
+Wer ein Konto verlässt, kann seine Auslagen vorher unter **Export** als Komplettpaket (ZIP mit
+Belegen) speichern.
 Administratoren haben keinen Zugriff auf fremde Auslagen, außer sie haben selbst eine Kassenrolle.
 
 ### Datenbank-Verbindung

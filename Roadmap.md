@@ -5,20 +5,18 @@ Geplante Funktionen und offene Punkte. Der verbindliche Stand steht in der
 
 ## Geplante Funktionen
 
-### Kommentare
+### E-Mail-Benachrichtigungen
 
-Einfache Kommentarfunktion für Auslagen und Einreichungen, damit Kassenwart oder Vorstand
-Rückfragen stellen und der Einreicher antworten kann. Einreichungen werden seit v3.1.1 als eigener
-Datensatz gespeichert; der Vorstand soll dann ebenfalls kommentieren dürfen.
+Versand über SMTP, z. B. um den Kassenwart auf neue Einreichungen und Mitglieder auf Rückfragen
+hinzuweisen.
 
 ## Umgesetzt
 
+- **v3.2.0:** Verlauf je Einreichung mit Rückfragen und Protokoll aller Statusänderungen,
+  Ungelesen-Hinweise, einklappbare Einreichungen, Bereiche „Abgeschlossen“ und „Abgebrochen“,
+  Ablehnung mit Begründung, breitere Darstellung am Laptop
 - **v3.1.1:** Kassenrollen Kassenwart und Vorstand, Status „Erstattung veranlasst“, Einreichungen
   als feste Gruppen mit gespeichertem PDF (siehe [Kassenwart und Vorstand](Kassenwart-und-Vorstand))
-
-### E-Mail-Benachrichtigungen
-
-Versand über SMTP, z. B. um den Kassenwart auf neue Einreichungen hinzuweisen.
 
 ## Qualität
 
