@@ -32,11 +32,12 @@ Einen Beleg musst du nicht sofort anhängen. Du kannst ihn später nachreichen
 Unter **Übersicht** siehst du oben die Gesamtsumme und darunter die Summen je Status.
 Mit den Knöpfen **Alle / Offen / Eingereicht / Veranlasst / Erstattet** filterst du die Liste.
 
-Tippe auf eine Auslage, um die **Details** zu öffnen. Dort kannst du:
+Die Liste ist zweigeteilt: Oben stehen deine **offenen** Auslagen einzeln, darunter deine
+**Einreichungen**. Jede Einreichung ist ein Kasten mit Datum, Anzahl, Summe, Status und den
+zugehörigen Auslagen.
 
-- **den Status ändern:** auf *Offen*, *Eingereicht* oder *Erstattet* tippen. Setze eine Auslage
-  auf **Erstattet**, sobald das Geld angekommen ist. *Erstattung veranlasst* setzt nur der
-  Kassenwart, der Knopf ist für dich deshalb ausgegraut.
+Tippe auf eine Auslage, um die **Details** zu öffnen. Bei einer **offenen** Auslage kannst du dort:
+
 - **den Beleg ansehen**, **⬇ herunterladen**, **ersetzen** (📷 Neues Foto, 📁 Andere Datei) oder
   **entfernen**. Fehlt der Beleg, kannst du ihn hier nachreichen.
 - mit **✏️ Angaben bearbeiten** Datum, Händler, Betrag und Verwendungszweck ändern.
@@ -44,12 +45,29 @@ Tippe auf eine Auslage, um die **Details** zu öffnen. Dort kannst du:
 
 Geschlossen wird das Fenster mit ✕, mit einem Tipp daneben oder mit der Zurück-Taste des Smartphones.
 
-**🔒 Nach „Erstattung veranlasst“ ist die Auslage gesperrt.** Damit nachvollziehbar bleibt, was
-erstattet wurde, kannst du sie dann nicht mehr löschen. Auch Angaben und Beleg kannst du nicht mehr
-ändern; den Beleg kannst du weiterhin ansehen und herunterladen. Den Status kannst du nur noch
-zwischen *Erstattung veranlasst* und *Erstattet* wechseln. Im Detail-Fenster steht, wann und von
-wem die Erstattung veranlasst wurde. Ist etwas falsch, wende dich an den Kassenwart. Er kann die
-Veranlassung zurücknehmen, solange du die Auslage noch nicht auf *Erstattet* gesetzt hast.
+**🔒 Eingereichte Auslagen gehören zu ihrer Einreichung.** Ab dem Einreichen lässt sich eine
+Auslage einzeln nicht mehr ändern oder löschen; den Beleg kannst du weiterhin ansehen und
+herunterladen. Der Status gilt immer für die ganze Einreichung. Die Knöpfe dafür stehen am Kasten
+der Einreichung in der Übersicht:
+
+Mit **📄 Einreichungs-PDF** öffnest du das beim Einreichen erstellte PDF erneut. (Kästen
+„Übernommen aus früherem Stand“ haben kein gespeichertes PDF.)
+
+| Status der Einreichung | Knöpfe |
+|---|---|
+| *Eingereicht* | **↩ Einreichung zurückziehen**: alle Auslagen werden wieder offen, du kannst sie ändern und neu einreichen. **● Als erstattet markieren**: das Geld ist angekommen. |
+| *Erstattung veranlasst* | **● Geld erhalten – als erstattet markieren** |
+| *Erstattet* | **↩ Doch noch nicht erstattet**: falls du dich vertippt hast |
+
+Nach *Erstattung veranlasst* kannst du die Einreichung nicht mehr zurückziehen. Am Kasten steht,
+wann und von wem die Erstattung veranlasst wurde. Ist etwas falsch, wende dich an den Kassenwart.
+Er kann die Veranlassung zurücknehmen, solange du nicht *Erstattet* gesetzt hast.
+
+Lehnen Kassenwart oder Vorstand eine Einreichung ab, stehen alle ihre Auslagen bei dir wieder auf
+**Offen**. Du kannst sie dann ändern und neu einreichen.
+
+Auslagen aus der Zeit vor den Einreichungen (frühere Versionen) sind je Status zu einem Kasten
+**Übernommen aus früherem Stand** zusammengefasst.
 
 Hast du die App auf mehreren Geräten geöffnet, holt sie beim Zurückwechseln automatisch den
 neuesten Stand vom Server.
@@ -67,8 +85,14 @@ So gibst du deine offenen Auslagen bei der Kasse ab:
 6. Das PDF so an die Kasse schicken, wie es in deinem Verein üblich ist, z. B. per E-Mail oder
    ausgedruckt.
 
-Die eingereichten Auslagen stehen danach auf **Eingereicht**. Tippst du im Fenster
-„Datei ist fertig“ auf **Abbrechen**, bleiben sie **Offen**.
+Die eingereichten Auslagen stehen danach auf **Eingereicht** und erscheinen in der Übersicht
+zusammen als eine Einreichung. Das PDF wird dabei mit der Einreichung gespeichert: Du, der
+Kassenwart und der Vorstand können es später jederzeit über **📄 Einreichungs-PDF** am Kasten der
+Einreichung wieder öffnen oder herunterladen. Tippst du im Fenster „Datei ist fertig“ auf
+**Abbrechen**, bleiben die Auslagen **Offen** und es wird nichts gespeichert.
+
+Ist das PDF zu groß für den Server, meldet die App das und reicht nichts ein. Reiche dann weniger
+Auslagen auf einmal ein.
 
 Kassenwart und Vorstand sehen deine Einreichung jetzt auch in der App, zusammen mit den Belegen.
 Das PDF schickst du trotzdem wie gewohnt an die Kasse.

@@ -37,10 +37,11 @@ api/config/config.php     wird bei der Einrichtung erzeugt (DB-Zugang + Schlüss
 - Jede Route prüft zuerst `erfordereLogin()`, `erfordereAdmin()` bzw. `erfordereKassenrolle()`;
   Auslagen-Zugriffe immer mit `benutzer_id = ?` einschränken.
 - Einzige Ausnahme sind die Routen in `routen/kasse.php`: fremde Auslagen nur mit Kassenrolle und
-  nur ab Status „eingereicht“; der Vorstand liest nur, der Kassenwart schaltet nur
-  eingereicht ↔ veranlasst. `rolle` (admin/user) und `kassenrolle` sind unabhängig voneinander.
-- Ist `veranlasst_am` gesetzt, ist eine Auslage gesperrt (nicht löschbar, Angaben/Beleg
-  unveränderlich, Status nur veranlasst ↔ erstattet).
+  nur ab Status „eingereicht“; der Kassenwart schaltet nur eingereicht ↔ veranlasst, Kassenwart und
+  Vorstand können eine Einreichung ablehnen. `rolle` (admin/user) und `kassenrolle` sind unabhängig.
+- Einreichungen sind feste Gruppen: jede nicht offene Auslage gehört zu genau einer, Status ändert
+  sich nur für die ganze Gruppe; einzeln sind eingereichte Auslagen nicht änderbar oder löschbar.
+  Ist `veranlasst_am` gesetzt, lässt sich die Gruppe nicht mehr zurückziehen oder ablehnen.
 
 ### API-Routen (`api/?r=…`)
 
@@ -49,15 +50,16 @@ api/config/config.php     wird bei der Einrichtung erzeugt (DB-Zugang + Schlüss
 | `einrichtung.php` | `GET status`, `POST einrichtung` |
 | `anmeldung.php` | `POST anmeldung/passwort`, `anmeldung/mfa`, `anmeldung/passkey-optionen`, `anmeldung/passkey`, `abmeldung` |
 | `profil.php` | `GET profil`, `PUT profil/stammdaten`, `POST profil/passwort`, `profil/totp/{start,bestaetigen,deaktivieren,neue-codes}`, `POST/DELETE profil/passkey`, `POST profil/passkey-optionen` |
-| `auslagen.php` | `GET/POST/PUT/DELETE auslagen`, `POST auslagen/status`, `POST/DELETE einreichungen`, `GET/PUT/DELETE beleg` |
-| `kasse.php` | `GET kasse/auslagen`, `GET kasse/beleg`, `POST kasse/status` (Kassenwart/Vorstand) |
+| `auslagen.php` | `GET/POST/PUT/DELETE auslagen`, `GET/PUT/DELETE beleg` |
+| `einreichungen.php` | `POST/DELETE einreichungen`, `POST einreichungen/status`, `POST einreichungen/uebernahme`, `GET/PUT einreichungen/pdf` |
+| `kasse.php` | `GET kasse/auslagen`, `GET kasse/beleg`, `GET kasse/einreichung/pdf`, `POST kasse/einreichung/status`, `POST kasse/einreichung/ablehnen` (Kassenwart/Vorstand) |
 | `admin.php` | `GET/POST/PUT admin/benutzer`, `POST admin/benutzer/{passwort,mfa-zuruecksetzen,loeschen}`, `GET/POST admin/db`, `POST admin/db/test` |
 
-### Datenbank (Schema 2)
+### Datenbank (Schema 4)
 
 `va_meta`, `va_benutzer` (mit `kassenrolle`), `va_wiederherstellung`, `va_passkeys`,
-`va_einreichungen`, `va_auslagen` (mit `einreichung_id`, `veranlasst_am`, `veranlasst_von`),
-`va_belege` (Belege als LONGBLOB), `va_anmeldeversuche`.
+`va_einreichungen` (mit `art`: einreichung/uebernahme), `va_auslagen` (mit `einreichung_id`, `veranlasst_am`, `veranlasst_von`),
+`va_belege` (Belege als LONGBLOB), `va_einreichung_pdfs` (PDF als LONGBLOB), `va_anmeldeversuche`.
 
 ## Frontend
 

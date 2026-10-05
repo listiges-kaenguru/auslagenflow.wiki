@@ -3,7 +3,7 @@
 ## Datensicherung
 
 Regelmäßig die **Datenbank sichern** (z. B. `mysqldump` oder Backup-Funktion des Hosters) – sie
-enthält auch alle Belege. Zusätzlich die Datei `api/config/config.php` sichern: Sie enthält den
+enthält auch alle Belege und Einreichungs-PDFs. Zusätzlich die Datei `api/config/config.php` sichern: Sie enthält den
 Schlüssel für die TOTP-Geheimnisse.
 
 Jedes Mitglied kann außerdem unter **Export → Datensicherung** ein ZIP seiner eigenen Daten
@@ -34,10 +34,12 @@ Nach einem Wechsel müssen sich alle neu anmelden.
 - Strikte Content-Security-Policy: keine Inline-Skripte oder -Styles
 - Jeder Benutzer sieht ausschließlich seine eigenen Auslagen; Admins verwalten Konten, sehen aber
   keine fremden Auslagen. Einzige Ausnahme: Kassenwart und Vorstand sehen fremde Auslagen ab Status
-  „eingereicht“ (offene nie); ändern darf nur der Kassenwart, und nur den Status
-  „Erstattung veranlasst“. Die IBAN der Mitglieder sieht nur der Kassenwart
-- Auslagen mit veranlasster Erstattung lassen sich nicht mehr löschen oder ändern; Konten mit solchen
-  Auslagen kann der Admin nur sperren, nicht löschen
+  „eingereicht“ (offene nie). Inhalte ändern können sie nicht: Der Kassenwart setzt nur
+  „Erstattung veranlasst“, Kassenwart und Vorstand können eine Einreichung als Ganzes ablehnen.
+  Die IBAN der Mitglieder sieht nur der Kassenwart
+- Eingereichte Auslagen sind einzeln nicht mehr änderbar oder löschbar; nach veranlasster Erstattung
+  lässt sich auch die Einreichung nicht mehr zurückziehen. Konten mit solchen Auslagen kann der Admin
+  nur sperren, nicht löschen
 - Der letzte aktive Admin kann nicht gesperrt, herabgestuft oder gelöscht werden
 
 ## Bekannte Eigenheiten

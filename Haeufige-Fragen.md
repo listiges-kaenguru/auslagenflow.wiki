@@ -30,13 +30,15 @@ Firefox. Dort speicherst du es über das Download-Symbol ⬇.
 
 **Kann der Administrator meine Auslagen sehen?**
 Nein. Administratoren verwalten nur die Konten. Deine offenen Auslagen sieht niemand außer dir.
-Sobald du einreichst, sehen **Kassenwart** und **Vorstand** sie, aber nur lesend. Der Kassenwart
-kann nur „Erstattung veranlasst“ setzen.
+Sobald du einreichst, sehen **Kassenwart** und **Vorstand** sie. Ändern können sie deine Auslagen
+nicht: Der Kassenwart setzt nur „Erstattung veranlasst“, und beide können eine Einreichung
+ablehnen. Dann bekommst du sie als offene Auslagen zurück.
 
 **Ich habe versehentlich eingereicht.**
-Öffne die Auslage in der Übersicht und setze den Status wieder auf **Offen**. Das geht, solange der
-Kassenwart die Erstattung noch nicht veranlasst hat.
+Tippe in der Übersicht am Kasten der Einreichung auf **↩ Einreichung zurückziehen**. Das geht,
+solange der Kassenwart die Erstattung noch nicht veranlasst hat.
 
 **Ich kann eine Auslage nicht mehr löschen oder ändern.**
-Der Kassenwart hat die Erstattung schon veranlasst (🔒, siehe
+Sie gehört zu einer Einreichung. Ziehe die Einreichung zurück, dann ist die Auslage wieder offen.
+Ist die Erstattung schon veranlasst, geht das nicht mehr (🔒, siehe
 [Auslagen ansehen und ändern](Auslagen-erfassen-und-einreichen#auslagen-ansehen-und-ändern)).
