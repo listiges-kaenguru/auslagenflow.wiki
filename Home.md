@@ -5,7 +5,7 @@ reichen sie gesammelt als PDF bei der Kasse ein und sehen jederzeit, was offen, 
 erstattet ist. Die Daten liegen zentral in MySQL/MariaDB, jede Person hat ein eigenes Konto.
 Läuft auf normalem Shared-Webhosting mit PHP – ohne Build-Schritt, ohne npm oder Composer.
 
-Aktuelle Version: **3.1.0** · Lizenz: **GPL-3.0** · Quellcode: [Repository](https://github.com/listiges-kaenguru/AuslagenVerwaltung)
+Aktuelle Version: **3.1.1** · Lizenz: **GPL-3.0** · Quellcode: [Repository](https://github.com/listiges-kaenguru/AuslagenVerwaltung)
 
 ## Für Vereinsmitglieder
 
