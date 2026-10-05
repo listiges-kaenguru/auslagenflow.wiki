@@ -58,7 +58,8 @@ api/config/config.php     wird bei der Einrichtung erzeugt (DB-Zugang + Schlüss
   Formulare über `data-formular="x"` → Handler `formular:x`.
 - Nutzerdaten in Templates immer durch `escapeHtml()`.
 - Module sprechen über DOM-Events miteinander (`daten-geaendert`, `benutzer-geaendert`,
-  `angemeldet`, `abgemeldet`, `nicht-angemeldet`, `ansicht-rendern`, `design-geaendert`).
+  `angemeldet`, `abgemeldet`, `nicht-angemeldet`, `ansicht-rendern`, `design-geaendert`,
+  `version-geaendert`).
 
 ## Konventionen
 

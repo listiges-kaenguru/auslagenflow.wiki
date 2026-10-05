@@ -34,7 +34,8 @@ Auch als installierte App braucht VereinsAuslagen eine **Internetverbindung**, w
 dem Server liegen.
 
 **Neue Version verfügbar:** Erscheint dieser Hinweis, tippe auf **Aktualisieren**. Deine Daten
-bleiben dabei erhalten.
+bleiben dabei erhalten. Welche Version du gerade nutzt, siehst du ganz unten im Profil
+(siehe [App-Version](Profil-und-Anmeldesicherheit#app-version)).
 
 ## Die App im Überblick
 
