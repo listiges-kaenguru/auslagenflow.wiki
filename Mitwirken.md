@@ -46,4 +46,4 @@ willkommen – wer ihn einreicht, sollte ihn verstanden und geprüft haben.
 
 ## Lizenz
 
-Beiträge werden unter der **GPL-3.0** veröffentlicht, wie das Projekt selbst.
+Beiträge werden unter der **AGPL-3.0** veröffentlicht, wie das Projekt selbst.

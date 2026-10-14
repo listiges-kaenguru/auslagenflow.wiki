@@ -60,3 +60,14 @@ Nach einem Wechsel müssen sich alle neu anmelden.
   speichert.
 - **Passkeys** funktionieren nur über HTTPS (oder `localhost`) und sind an die Domain gebunden.
   Zieht die App auf eine andere Adresse um, müssen alle Passkeys neu eingerichtet werden.
+
+## Lizenz und Quelltext
+
+VereinsAuslagen steht seit v3.2.1 unter der **GNU Affero General Public License v3.0** (vorher
+GPL-3.0). Die AGPL verlangt, dass alle, die die App über das Netz nutzen, den Quelltext der
+laufenden Version erhalten können. Dafür verlinken die Anmeldeseite und das Profil (unter
+„App-Version“) auf das Repository.
+
+Wer die App **verändert** betreibt, muss den eigenen geänderten Quelltext bereitstellen und
+`QUELLTEXT_URL` in `js/hilfen.js` darauf zeigen lassen (danach `VERSION` in `sw.js` erhöhen).
+Für den unveränderten Betrieb ist nichts zu tun.

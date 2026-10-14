@@ -54,3 +54,6 @@ Ganz unten im Profil steht unter **App-Version**, welche Version der App gerade 
 eine neuere Version, erscheint dort der Hinweis **Aktualisierung verfügbar** mit der neuen
 Versionsnummer. Tippe auf **🔄 Jetzt aktualisieren**, die App lädt dann neu. Deine Daten bleiben
 dabei erhalten.
+
+Darunter (und auf der Anmeldeseite) steht, dass VereinsAuslagen freie Software unter der GNU AGPL v3
+ist. Über **Quelltext** kommst du zum Programmcode der App.
