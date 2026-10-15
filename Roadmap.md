@@ -1,7 +1,7 @@
 # Roadmap
 
 Geplante Funktionen und offene Punkte. Der verbindliche Stand steht in der
-[CHANGELOG.md](https://github.com/listiges-kaenguru/AuslagenVerwaltung/blob/main/CHANGELOG.md#offene-punkte--ideen).
+[CHANGELOG.md](https://github.com/listiges-kaenguru/auslagenflow/blob/main/CHANGELOG.md#offene-punkte--ideen).
 
 ## Geplante Funktionen
 

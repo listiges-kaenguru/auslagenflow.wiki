@@ -2,8 +2,8 @@
 
 Kein Build, keine Abhängigkeiten per npm/composer: reines ES-Module-JavaScript, CSS und PHP 8.1+.
 Bibliotheken (jszip, pdf-lib, qrcode) liegen fertig in `vendor/` und werden erst bei Bedarf geladen.
-Die verbindlichen Konventionen stehen in [CLAUDE.md](https://github.com/listiges-kaenguru/AuslagenVerwaltung/blob/main/CLAUDE.md), der aktuelle Stand
-in [CHANGELOG.md](https://github.com/listiges-kaenguru/AuslagenVerwaltung/blob/main/CHANGELOG.md).
+Die verbindlichen Konventionen stehen in [CLAUDE.md](https://github.com/listiges-kaenguru/auslagenflow/blob/main/CLAUDE.md), der aktuelle Stand
+in [CHANGELOG.md](https://github.com/listiges-kaenguru/auslagenflow/blob/main/CHANGELOG.md).
 Wie du Fehler meldest und Änderungen einreichst, steht unter [Mitwirken](Mitwirken).
 
 ## Aufbau
@@ -102,4 +102,4 @@ PHP-Dateien und `node --check` auf geänderte JS-Dateien.
 ## Entstehung
 
 Die App ist per **Vibecoding** mit [Claude](https://claude.ai) (Anthropic) entstanden.
-Fehlermeldungen und Verbesserungsvorschläge sind willkommen – gern als [Issue](https://github.com/listiges-kaenguru/AuslagenVerwaltung/issues), siehe [Mitwirken](Mitwirken).
+Fehlermeldungen und Verbesserungsvorschläge sind willkommen – gern als [Issue](https://github.com/listiges-kaenguru/auslagenflow/issues), siehe [Mitwirken](Mitwirken).

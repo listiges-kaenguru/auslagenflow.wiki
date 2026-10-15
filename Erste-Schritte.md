@@ -1,6 +1,6 @@
 # Erste Schritte
 
-Willkommen bei VereinsAuslagen. Diese Seite erklärt die erste Anmeldung, die Installation auf dem Smartphone und den Aufbau der App.
+Willkommen bei AuslagenFlow. Diese Seite erklärt die erste Anmeldung, die Installation auf dem Smartphone und den Aufbau der App.
 
 ## Erste Anmeldung
 
@@ -19,7 +19,7 @@ Vereins: einen **Benutzernamen**, ein **Startpasswort** und die **Adresse** der 
 
 ## App auf dem Smartphone installieren
 
-Du kannst VereinsAuslagen wie eine normale App auf den Startbildschirm legen.
+Du kannst AuslagenFlow wie eine normale App auf den Startbildschirm legen.
 
 - **Android (Chrome, Edge, Samsung Internet):** Unter der Kopfzeile erscheint der Hinweis
   „App installieren“. Tippe auf **Installieren**. Alternativ findest du im Browser-Menü
@@ -30,7 +30,7 @@ Du kannst VereinsAuslagen wie eine normale App auf den Startbildschirm legen.
 
 Wenn du den Hinweis mit ✕ schließt, erscheint er 14 Tage lang nicht wieder.
 
-Auch als installierte App braucht VereinsAuslagen eine **Internetverbindung**, weil die Daten auf
+Auch als installierte App braucht AuslagenFlow eine **Internetverbindung**, weil die Daten auf
 dem Server liegen.
 
 **Neue Version verfügbar:** Erscheint dieser Hinweis, tippe auf **Aktualisieren**. Deine Daten

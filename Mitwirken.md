@@ -2,19 +2,19 @@
 
 Beiträge jeder Art sind willkommen: Fehlermeldungen, Ideen, Verbesserungen an der Dokumentation
 und Code. Die vollständige Anleitung steht in
-[CONTRIBUTING.md](https://github.com/listiges-kaenguru/AuslagenVerwaltung/blob/main/CONTRIBUTING.md).
+[CONTRIBUTING.md](https://github.com/listiges-kaenguru/auslagenflow/blob/main/CONTRIBUTING.md).
 
 ## Fragen und Ideen
 
 - Zuerst in der [Roadmap](Roadmap) und den
-  [Issues](https://github.com/listiges-kaenguru/AuslagenVerwaltung/issues) nachsehen – vielleicht
+  [Issues](https://github.com/listiges-kaenguru/auslagenflow/issues) nachsehen – vielleicht
   ist die Idee schon erfasst.
 - Neue Funktionen **erst als Issue vorschlagen**, bevor Zeit in Code fließt. So lässt sich klären,
   ob die Idee zum Projekt passt (kleine Vereine, Betrieb per FTP-Upload, keine Abhängigkeiten).
 
 ## Fehler melden
 
-Ein gutes [Issue](https://github.com/listiges-kaenguru/AuslagenVerwaltung/issues/new) enthält:
+Ein gutes [Issue](https://github.com/listiges-kaenguru/auslagenflow/issues/new) enthält:
 
 - **Schritte zum Nachstellen**, was erwartet wurde und was stattdessen passiert ist
 - App-Version (`sw.js` → `VERSION`), Browser und Gerät
@@ -27,7 +27,7 @@ oder Inhalte von `api/config/config.php`.
 ## Sicherheitslücken melden
 
 Sicherheitsprobleme **nicht als öffentliches Issue**, sondern vertraulich über GitHub melden:
-**Security → [Report a vulnerability](https://github.com/listiges-kaenguru/AuslagenVerwaltung/security/advisories/new)**.
+**Security → [Report a vulnerability](https://github.com/listiges-kaenguru/auslagenflow/security/advisories/new)**.
 Eine Korrektur wird veröffentlicht, bevor Details öffentlich werden.
 
 ## Code beitragen

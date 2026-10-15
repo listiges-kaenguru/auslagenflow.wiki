@@ -25,7 +25,7 @@ mit dem eigenen Admin-Passwort bestätigen.
 
 - **Leere Ziel-Datenbank**: wahlweise *alle Daten übernehmen* (Benutzer, Auslagen, Belege,
   Passkeys) oder nur das eigene Admin-Konto mitnehmen.
-- **Ziel enthält bereits VereinsAuslagen-Daten**: Der Wechsel klappt nur, wenn dort ein aktives
+- **Ziel enthält bereits AuslagenFlow-Daten**: Der Wechsel klappt nur, wenn dort ein aktives
   Admin-Konto mit gleichem Benutzernamen existiert (Schutz vor Aussperren).
 - **Gleiche Datenbank**: Es werden nur die Zugangsdaten (z. B. ein neues DB-Passwort) aktualisiert.
 
@@ -63,7 +63,7 @@ Nach einem Wechsel müssen sich alle neu anmelden.
 
 ## Lizenz und Quelltext
 
-VereinsAuslagen steht seit v3.2.1 unter der **GNU Affero General Public License v3.0** (vorher
+AuslagenFlow steht seit v3.2.1 unter der **GNU Affero General Public License v3.0** (vorher
 GPL-3.0). Die AGPL verlangt, dass alle, die die App über das Netz nutzen, den Quelltext der
 laufenden Version erhalten können. Dafür verlinken die Anmeldeseite und das Profil (unter
 „App-Version“) auf das Repository.

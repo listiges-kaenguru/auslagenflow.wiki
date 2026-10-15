@@ -10,7 +10,7 @@
 
 ## Schritt für Schritt
 
-1. Das Repository herunterladen (unter [Releases](https://github.com/listiges-kaenguru/AuslagenVerwaltung/releases) als ZIP oder per `git clone`) und
+1. Das Repository herunterladen (unter [Releases](https://github.com/listiges-kaenguru/auslagenflow/releases) als ZIP oder per `git clone`) und
    den Inhalt per FTP/SFTP auf den Webspace laden (z. B. nach `https://verein.example.org/auslagen/`).
    Die Dokumentationsdateien (`*.md`, `LICENSE`) werden auf dem Server nicht gebraucht.
 2. Dem Webserver **Schreibrechte für `api/config/`** geben – dort wird die Konfiguration abgelegt.
@@ -53,7 +53,7 @@ nachgezogen. Die installierten Apps zeigen den Hinweis „Neue Version verfügba
 
 ## Umstieg von der Einzelplatz-Version
 
-Frühere Versionen von VereinsAuslagen liefen ohne Server und speicherten alles im Browser.
+Frühere Versionen der App (damals noch „VereinsAuslagen“) liefen ohne Server und speicherten alles im Browser.
 Jedes Mitglied übernimmt seine Daten selbst:
 
 Dafür vorübergehend die Datensicherung einschalten (`'datensicherung' => true` in

@@ -1,11 +1,13 @@
-# VereinsAuslagen
+# AuslagenFlow
+
+**Von der Auslage bis zur Erstattung.** Bis v3.2.1 hieß die App „VereinsAuslagen“.
 
 Web-App (PWA) für kleine Vereine: Mitglieder erfassen ihre Auslagen mit Belegfoto oder PDF,
 reichen sie gesammelt als PDF bei der Kasse ein und sehen jederzeit, was offen, eingereicht oder
 erstattet ist. Die Daten liegen zentral in MySQL/MariaDB, jede Person hat ein eigenes Konto.
 Läuft auf normalem Shared-Webhosting mit PHP – ohne Build-Schritt, ohne npm oder Composer.
 
-Aktuelle Version: **v3.2.1** · Lizenz: **AGPL-3.0** · Quellcode: [Repository](https://github.com/listiges-kaenguru/AuslagenVerwaltung)
+Aktuelle Version: **v3.3.0** · Lizenz: **AGPL-3.0** · Quellcode: [Repository](https://github.com/listiges-kaenguru/auslagenflow)
 
 ## Für Vereinsmitglieder
 
@@ -42,4 +44,4 @@ Aktuelle Version: **v3.2.1** · Lizenz: **AGPL-3.0** · Quellcode: [Repository](
 - Admin-Bereich: Benutzer anlegen, sperren, zurücksetzen, löschen; Datenbank-Verbindung wechseln
 
 > Die ausführliche Bedienungsanleitung steht auch als eine Datei im Repository:
-> [BENUTZERHANDBUCH.md](https://github.com/listiges-kaenguru/AuslagenVerwaltung/blob/main/BENUTZERHANDBUCH.md).
+> [BENUTZERHANDBUCH.md](https://github.com/listiges-kaenguru/auslagenflow/blob/main/BENUTZERHANDBUCH.md).
