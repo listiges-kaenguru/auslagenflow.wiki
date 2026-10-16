@@ -2,8 +2,9 @@
 
 Kein Build, keine Abhängigkeiten per npm/composer: reines ES-Module-JavaScript, CSS und PHP 8.1+.
 Bibliotheken (jszip, pdf-lib, qrcode) liegen fertig in `vendor/` und werden erst bei Bedarf geladen.
-Die verbindlichen Konventionen stehen in [CLAUDE.md](https://github.com/listiges-kaenguru/auslagenflow/blob/main/CLAUDE.md), der aktuelle Stand
-in [CHANGELOG.md](https://github.com/listiges-kaenguru/auslagenflow/blob/main/CHANGELOG.md).
+Die verbindlichen Konventionen stehen in [CLAUDE.md](https://github.com/listiges-kaenguru/auslagenflow/blob/main/CLAUDE.md), der technische Stand
+in [docs/ENTWICKLUNG.md](https://github.com/listiges-kaenguru/auslagenflow/blob/main/docs/ENTWICKLUNG.md), die Änderungen in
+[CHANGELOG.md](https://github.com/listiges-kaenguru/auslagenflow/blob/main/CHANGELOG.md).
 Wie du Fehler meldest und Änderungen einreichst, steht unter [Mitwirken](Mitwirken).
 
 ## Aufbau
