@@ -8,6 +8,7 @@ erstattet ist. Die Daten liegen zentral in MySQL/MariaDB, jede Person hat ein ei
 Läuft auf normalem Shared-Webhosting mit PHP – ohne Build-Schritt, ohne npm oder Composer.
 
 Aktuelle Version: **v3.3.0** · Lizenz: **AGPL-3.0** · Quellcode: [Repository](https://github.com/listiges-kaenguru/auslagenflow)
+· Projektseite mit Anleitung und Demo: [auslagenflow.schmaralde.de](https://auslagenflow.schmaralde.de/)
 
 ## Für Vereinsmitglieder
 
