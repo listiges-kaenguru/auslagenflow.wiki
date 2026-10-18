@@ -7,7 +7,7 @@ reichen sie gesammelt als PDF bei der Kasse ein und sehen jederzeit, was offen, 
 erstattet ist. Die Daten liegen zentral in MySQL/MariaDB, jede Person hat ein eigenes Konto.
 Läuft auf normalem Shared-Webhosting mit PHP – ohne Build-Schritt, ohne npm oder Composer.
 
-Aktuelle Version: **v3.4.0** · Lizenz: **AGPL-3.0** · Quellcode: [Repository](https://github.com/listiges-kaenguru/auslagenflow)
+Aktuelle Version: **v3.4.1** · Lizenz: **AGPL-3.0** · Quellcode: [Repository](https://github.com/listiges-kaenguru/auslagenflow)
 · Projektseite mit Anleitung und Demo: [auslagenflow.schmaralde.de](https://auslagenflow.schmaralde.de/)
 
 ## Für Vereinsmitglieder

@@ -12,6 +12,7 @@ hinzuweisen.
 
 ## Umgesetzt
 
+- **v3.4.1:** Sicherheitskorrektur: begrenzte Verschachtelungstiefe beim Auswerten von Passkey-Daten (CBOR)
 - **v3.4.0:** Versionsprüfung gegen das neueste Release auf GitHub im Profil (Abfrage durch den Server)
 - **v3.2.0:** Verlauf je Einreichung mit Rückfragen und Protokoll aller Statusänderungen,
   Ungelesen-Hinweise, einklappbare Einreichungen, Bereiche „Abgeschlossen“ und „Abgebrochen“,
