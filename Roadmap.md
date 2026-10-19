@@ -22,5 +22,4 @@ hinzuweisen.
 
 ## Qualität
 
-- Automatisierte Tests zumindest für die API-Routen
 - Ende-zu-Ende-Test auf echtem Webhosting (Apache mit `.htaccess`, nginx-Regeln)
